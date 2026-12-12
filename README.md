@@ -22,9 +22,8 @@
 <h2>I. Preface</h2>
 
 <p>
-  I am an autistic trans woman with a particular fondness for artificial intelligence<br />
-  and for the slightly improvisational craft of <i>AI-assisted coding</i>:<br />
-  letting curiosity set the course and rigour follow close behind.
+  I am an autistic trans woman with a particular interest in artificial intelligence<br />
+  and the slightly unconventional habit of <i>AI-assisted coding.</i><br />
 </p>
 
 <p>
